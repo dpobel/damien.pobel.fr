@@ -1,12 +1,13 @@
 ---
 title: Lectures
-updated: 2026-11-05
+updated: 2026-12-01
 ---
 
 # Lectures
 
 ## 2026
 
+* [Les Quinze premières vies d'Harry August](https://www.hachette.fr/livre/les-quinze-premieres-vies-dharry-august-9791028121624/) (Claire North)
 * [La Maison des Jeux - L'intégrale](https://belial.fr/legacy/a/claire-north/la-maison-des-jeux-l-integrale) (Claire North)
 * [Black-out - Demain il sera trop tard](https://www.livredepoche.com/livre/black-out-9782253098690/) (Marc Elsberg)
 * [Éphémère - Tome 1 - Promesses murmurées](https://www.hachetteromans.fr/livre/ephemere-tome-1-promesses-murmurees-9782017258469/) (Emma Dinkel)
