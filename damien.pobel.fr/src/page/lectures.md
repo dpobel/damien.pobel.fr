@@ -1,12 +1,13 @@
 ---
 title: Lectures
-updated: 2026-12-01
+updated: 2026-12-08
 ---
 
 # Lectures
 
 ## 2026
 
+* [Cerveau et stéréotypes de sexe. Comment faire dire à la biologie ce qu'elle ne dit pas](https://metadechoc.fr/livre/cerveau-et-stereotypes-de-sexe/) (Elisabeth Feytit et Odile Fillod)
 * [Les Quinze premières vies d'Harry August](https://www.hachette.fr/livre/les-quinze-premieres-vies-dharry-august-9791028121624/) (Claire North)
 * [La Maison des Jeux - L'intégrale](https://belial.fr/legacy/a/claire-north/la-maison-des-jeux-l-integrale) (Claire North)
 * [Black-out - Demain il sera trop tard](https://www.livredepoche.com/livre/black-out-9782253098690/) (Marc Elsberg)
