@@ -1,12 +1,13 @@
 ---
 title: Lectures
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 # Lectures
 
 ## 2026
 
+* [Riches ensemble !](https://www.seuil.com/ouvrage/riches-ensemble-anne-laure-delatte/9782021611014) (Anne-Laure Delatte)
 * [Cerveau et stéréotypes de sexe. Comment faire dire à la biologie ce qu'elle ne dit pas](https://metadechoc.fr/livre/cerveau-et-stereotypes-de-sexe/) (Elisabeth Feytit et Odile Fillod)
 * [Les Quinze premières vies d'Harry August](https://www.hachette.fr/livre/les-quinze-premieres-vies-dharry-august-9791028121624/) (Claire North)
 * [La Maison des Jeux - L'intégrale](https://belial.fr/legacy/a/claire-north/la-maison-des-jeux-l-integrale) (Claire North)
